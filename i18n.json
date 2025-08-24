@@ -1,0 +1,9 @@
+{
+  "locales": ["ar", "en"],
+  "defaultLocale": "en",
+  "localeDetection": false,
+  "keySeparator": ":",
+  "pages": {
+    "*": ["common", "table"]
+  }
+}

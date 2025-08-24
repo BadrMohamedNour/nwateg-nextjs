@@ -1,0 +1,34 @@
+.CostCentersPage :global {
+  .head_ {
+    .headBtns {
+      gap: 12px;
+      button {
+        width: 230px;
+      }
+    }
+  }
+  @media (max-width: 850px) {
+    .head_ {
+      flex-direction: column;
+      align-items: flex-start;
+
+      .headBtns {
+        align-self: flex-end;
+      }
+    }
+  }
+  @media (max-width: 560px) {
+    .head_ {
+      .headBtns {
+        flex-direction: column;
+      }
+    }
+    .tableFilterS1 {
+      flex-direction: column-reverse;
+
+      .tableActions {
+        margin-bottom: 20px;
+      }
+    }
+  }
+}

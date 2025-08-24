@@ -1,0 +1,91 @@
+.reportsPage :global {
+  .ant-tabs-nav {
+    margin-bottom: 40px;
+    &::before {
+      display: none;
+    }
+    .ant-tabs-tab + .ant-tabs-tab {
+      margin: 0 0 0 6px;
+    }
+
+    .ant-tabs-ink-bar {
+      display: none;
+    }
+    .tab {
+      h4 {
+        color: #5f5f5f;
+        font-weight: 500;
+        font-size: 16px;
+        text-align: center;
+        margin-bottom: 0;
+      }
+      .Img {
+        width: 103px;
+        height: 76px;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 16px;
+
+        &.purchase,
+        &.expenses {
+          background-color: #f4f3ff;
+        }
+        &.customers {
+          background-color: #fefbed;
+        }
+        &.banks,
+        &.suppliers {
+          background-color: #f0f9fc;
+        }
+        &.box {
+          background-color: #fdf1fd;
+        }
+        &.salaries,
+        &.subCenters {
+          background-color: #fdf7ed;
+        }
+        &.sales {
+          background-color: #f1eff3;
+        }
+      }
+    }
+    .ant-tabs-tab-active {
+      .tab {
+        .Img {
+          &.purchase {
+            border: 1px solid #9d98dc;
+          }
+          &.customers {
+            border: 1px solid #ffe778;
+          }
+          &.banks {
+            border: 1px solid #8bd2ea;
+          }
+          &.expenses {
+            border: 1px solid #afa9ef;
+          }
+          &.box {
+            border: 1px solid #e777e7;
+          }
+          &.salaries {
+            border: 1px solid #ffbb4a;
+          }
+          &.sales {
+            border: 1px solid #c1a6dc;
+          }
+          &.suppliers {
+            border: 1px solid #72dcff;
+          }
+          &.subCenters {
+            border: 1px solid #ff93ff;
+          }
+        }
+      }
+    }
+  }
+  .tableActions {
+    margin: 20px 0 20px auto;
+  }
+}

@@ -1,0 +1,112 @@
+@import "_variables";
+
+.headerPages :global {
+  height: 60px;
+  width: 100%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  margin-top: 39px;
+  margin-bottom: 18px;
+
+  .container_ {
+    width: 100%;
+  }
+
+  .headerPages_ {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .Hsearch {
+    flex: 1;
+    height: 40px;
+    background-color: #fff;
+    margin-inline-end: 25px;
+    border-radius: 8px;
+    padding: 12px;
+
+    input {
+      font-size: 14px;
+      letter-spacing: 0.02em;
+      color: $c-s;
+      opacity: 0.4;
+    }
+  }
+
+  .hNotifyAndUser {
+    display: flex;
+    align-items: center;
+    min-width: 200px;
+    justify-content: flex-end;
+    position: relative;
+
+    .userMenu {
+      margin-inline-start: 22px;
+
+      a {
+        span {
+          margin-inline-start: 14px;
+          color: $c-s;
+          font-size: 16px;
+        }
+        svg {
+          font-size: 20px;
+          margin: 0px 12px;
+        }
+      }
+    }
+
+    .userImg {
+      display: flex;
+      align-items: center;
+
+      img {
+        width: 55px;
+        height: 55px;
+        border-radius: 50%;
+      }
+    }
+
+    .notif {
+      background: #ffffff;
+      width: 40px;
+      height: 40px;
+      display: flex;
+      justify-content: center;
+      border-radius: 8px;
+    }
+  }
+
+  @media (max-width: 767px) {
+    .Hsearch {
+    }
+  }
+
+  @media (max-width: 640px) {
+    height: auto;
+    .headerPages_ {
+      flex-direction: column;
+      padding-bottom: 20px;
+      align-items: flex-end;
+
+      .Hsearch {
+        width: 100%;
+        order: 2;
+        margin-inline-end: 0px;
+      }
+      .hNotifyAndUser {
+        width: 100%;
+        justify-content: space-between;
+      }
+    }
+  }
+
+  @media (max-width: 550px) {
+    .hNotifyAndUser {
+      min-width: 100%;
+      justify-content: center;
+    }
+  }
+}

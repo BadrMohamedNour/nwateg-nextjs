@@ -1,0 +1,61 @@
+.managementsCoomponent :global {
+  .sectionS2 {
+    padding: 36px 46px;
+
+    .ManagementsBtns_section {
+      margin-bottom: 100px;
+    }
+
+    .cardBtn {
+      a,
+      button {
+        height: 123px;
+        width: 100%;
+        background-color: #f9f9f9;
+        border-radius: 10px;
+        border: none;
+        margin-bottom: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        &.accountMg {
+          background-color: #f4f3ff;
+        }
+        &.dataMg {
+          background-color: #fefbed;
+        }
+        &.crMg {
+          background-color: #f0f9fc;
+        }
+        &.hrMg {
+          background-color: #f4f3ff;
+        }
+        &.manufactringMg {
+          background-color: #fdf1fd;
+        }
+        &.projectsMg {
+          background-color: #fdf7ed;
+        }
+        &.purchaseMg {
+          background-color: #f1eff3;
+        }
+        &.salesMg {
+          background-color: #f0f9fc;
+        }
+        &.servicesMg {
+          background-color: #efeff5;
+        }
+        &.storesMg {
+          background-color: #f0f9fc;
+        }
+      }
+      h4 {
+        text-align: center;
+        color: #5f5f5f;
+        font-weight: 500;
+        font-size: 16px;
+      }
+    }
+  }
+}

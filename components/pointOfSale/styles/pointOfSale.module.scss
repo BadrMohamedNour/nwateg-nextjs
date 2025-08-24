@@ -1,0 +1,19 @@
+.PointOfSalePage :global {
+  .tableFilterActions {
+    margin-bottom: 40px;
+    .tableFilterS1 {
+      margin-bottom: 0;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .tableFilterActions {
+      flex-direction: column-reverse;
+      align-items: flex-start;
+      margin-bottom: 20px;
+      .tableActions {
+        margin-bottom: 20px;
+      }
+    }
+  }
+}

@@ -1,0 +1,123 @@
+@import "variables";
+
+.indexPage :global {
+  .IndexTitleSection {
+    h3 {
+      font-size: 16px;
+      font-weight: 200;
+      color: $c-f-s;
+    }
+
+    button {
+      color: $c-f-s;
+
+      small {
+        padding: 6px;
+        font-size: 14px;
+      }
+
+      strong {
+        color: $c-f-s;
+        font-weight: bold;
+        font-size: 30px;
+        line-height: 0;
+      }
+    }
+  }
+
+  .cardHead {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    height: 100%;
+
+    .head {
+      margin-bottom: 14px;
+      align-items: flex-start;
+      gap: 10px;
+
+      .cardTBranches {
+        background: url(/icons/cards/cardTBranches.svg) no-repeat;
+        background-position: center;
+        background-color: #e8e8ff;
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+      }
+
+      .cardTSales {
+        background: url(/icons/cards/cardTSales.svg) no-repeat;
+        background-position: center;
+        background-color: #ffe6d8;
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+      }
+
+      .cardIView {
+        background: url(/icons/cards/cardTClients.svg) no-repeat;
+        background-position: center;
+        background-color: #f0e1ff;
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+      }
+
+      .cardIPrice {
+        background: url(/icons/cards/cardTProviders.svg) no-repeat;
+        background-position: center;
+        background-color: #d1ffe2;
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+      }
+    }
+
+    strong {
+      font-weight: 700;
+      font-size: 24px;
+      line-height: 17px;
+      color: $c-s;
+      letter-spacing: 0.02em;
+    }
+
+    .currency {
+      &:lang(ar) {
+        font-family: $f-ar;
+      }
+    }
+
+    h4 {
+      color: #333333;
+      font-weight: 400;
+      font-size: 16px;
+      letter-spacing: 0.02em;
+    }
+    span {
+      flex-shrink: 0;
+    }
+  }
+
+  .ChartHome {
+    min-height: 482px;
+  }
+
+  .sectionS1 {
+    margin-top: 25px;
+
+    .head_ {
+      padding: 16px 24px;
+    }
+  }
+
+  h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: $c-s;
+    letter-spacing: 0.02em;
+  }
+
+  @media (max-width: 991px) {
+  }
+}

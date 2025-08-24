@@ -1,0 +1,314 @@
+@import "_variables";
+
+.modalS1 {
+  width: 75% !important;
+
+  .ant-modal-header,
+  .ant-modal-content {
+    border-radius: 10px;
+  }
+
+  .ant-modal-header {
+    border-bottom: none;
+    padding: 0px 24px;
+
+    .ant-modal-title {
+      h4 {
+        font-size: 22px;
+        font-weight: 700;
+      }
+      small {
+        font-size: 12px;
+        color: $c-f-p;
+        margin-inline-start: 6px;
+      }
+    }
+  }
+
+  .ant-modal-content {
+    padding: 24px 34px 22px;
+
+    .ant-modal-close {
+      top: 10px;
+
+      span {
+        svg {
+          width: 20px;
+          height: 20px;
+          color: #000;
+        }
+      }
+    }
+    form {
+      .inputS1 {
+        label {
+          color: $c-f-p;
+        }
+      }
+    }
+  }
+
+  .summary {
+    background-color: $c-p;
+    color: #fff;
+    height: 100%;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    li {
+      padding: 25px;
+
+      &:not(:last-of-type) {
+        border-bottom: 1px solid #0f9a44;
+      }
+
+      .title {
+        font-size: 18px;
+      }
+      .num {
+        font-weight: 700;
+        font-size: 25px;
+      }
+    }
+  }
+  .paymentBtn {
+    margin-top: 12px;
+    button {
+      &:after {
+        width: 78%;
+      }
+    }
+  }
+}
+
+.modalS2 {
+  width: 84% !important;
+
+  .ant-modal-header,
+  .ant-modal-content {
+    border-radius: 10px;
+  }
+
+  .ant-modal-header {
+    border-bottom: none;
+    padding: 24px 34px 22px;
+
+    .ant-modal-title {
+      h4 {
+        font-size: 22px;
+        font-weight: 700;
+      }
+      small {
+        font-size: 12px;
+        color: $c-f-p;
+        margin-inline-start: 6px;
+      }
+    }
+  }
+
+  .ant-modal-content {
+    padding: 22px 34px 24px;
+
+    .ant-modal-close {
+      top: 10px;
+
+      span {
+        svg {
+          width: 20px;
+          height: 20px;
+          color: #000;
+        }
+      }
+    }
+
+    .inputSearch,
+    .selectFilter .ant-select-selector {
+      border: 1px solid #ececec;
+      border-radius: 5px;
+      box-shadow: none;
+    }
+  }
+  .ant-modal-footer {
+    padding-top: 30px;
+    display: flex;
+    justify-content: flex-end;
+  }
+  @media (max-width: 450px) {
+    width: 95% !important;
+
+    .ant-modal-header {
+      .ant-modal-title {
+        .des {
+          align-items: flex-start;
+
+          span {
+            margin-top: 3px !important;
+          }
+        }
+      }
+    }
+    .ant-modal-content {
+      padding: 10px;
+
+      .chooseProductForm {
+        margin-bottom: 20px;
+
+        .selectFilter {
+          width: 100% !important;
+        }
+      }
+    }
+  }
+}
+
+.products {
+  overflow-x: hidden;
+  overflow-y: auto;
+  margin-bottom: 32px;
+  .product {
+    box-shadow: 0px 2px 48px rgba(0, 0, 0, 0.06);
+    border-radius: 18px;
+    .productImg {
+      height: 157px;
+      background: #e4e6e9;
+      border-radius: 18px 18px 0px 0px;
+    }
+    .productInfo {
+      background-color: #ffffff;
+      padding: 18px;
+      border-radius: 0px 0px 18px 18px;
+
+      .title {
+        font-weight: 900;
+        font-size: 14px;
+        color: #333;
+        margin-bottom: 4px;
+      }
+      .price {
+        font-weight: 500;
+        font-size: 16px;
+        letter-spacing: 1px;
+        color: #77838f;
+      }
+    }
+  }
+}
+
+.UploadFileS1 {
+  width: 60% !important;
+  border-radius: 25px;
+
+  .promotionCard {
+    .card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #e5e5e5;
+      padding: 15px 25px;
+      cursor: pointer;
+
+      .title {
+        font-size: 16px;
+      }
+
+      .mainContent {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        .content {
+          color: #969696;
+          font-size: 13px;
+
+          .brandTitles {
+            gap: 5px;
+          }
+        }
+      }
+
+      .arrowIcon {
+        font-size: 30px;
+      }
+    }
+  }
+
+  .ant-modal-content {
+    border-radius: 25px;
+    overflow: hidden;
+
+    .ant-modal-header {
+      padding: 25px;
+
+      h3 {
+        font-size: 20px;
+        font-weight: bold;
+        color: #333;
+        margin: 0;
+      }
+
+      .icon {
+        font-size: 25px;
+        color: #333;
+        cursor: pointer;
+      }
+    }
+
+    .ant-modal-body {
+      padding: 0;
+    }
+
+    .ant-modal-footer {
+      padding: 30px;
+      background: #f2f2f2;
+
+      button {
+        margin-right: auto;
+        font-weight: bold;
+        color: #969696;
+        font-size: 16px;
+      }
+    }
+
+    .ant-modal-close-x {
+      display: none;
+    }
+  }
+}
+// UploadFileS1
+.UploadFileS1 {
+  .ant-modal-footer {
+    padding: 10px !important;
+  }
+
+  .ant-modal-close-x {
+    margin-top: 10px;
+    display: block !important;
+  }
+
+  .ant-upload-list-text-container {
+    padding: 20px 0px;
+  }
+
+  .ant-upload-drag-icon {
+    font-size: 35px;
+    margin-top: 20px;
+    margin-bottom: 0px !important;
+  }
+
+  .ant-modal-body {
+    padding: 20px !important;
+  }
+
+  .ant-upload {
+    border-radius: 10px;
+  }
+
+  .multipleFalse {
+    .ant-upload-list-picture-card-container {
+      width: 100%;
+      max-height: 100%;
+      margin-top: 20px;
+    }
+  }
+}

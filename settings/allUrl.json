@@ -1,0 +1,10 @@
+{
+    "apiUrl": "https://manager.bshopa.com/tenant-api/v1",
+    "dashboard": "https://tenant.bshopa.com",
+    "setCookieDomain": ".bshopa.com",
+    "setCookieDomain_": ".bshopa.com",
+    "UnAuthorizationRedirectUr": "https://bshopa.com/",
+    "imagesUrl": [
+        "manager.bshopa.com"
+    ]
+}

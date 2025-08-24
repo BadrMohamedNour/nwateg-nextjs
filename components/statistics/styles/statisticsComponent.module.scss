@@ -1,0 +1,137 @@
+.statisticsPage :global {
+  .StatisticsCards_section {
+    margin-bottom: 20px;
+
+    .card {
+      background-color: #fcfcfc;
+      padding: 22px 26px;
+      border-radius: 5px;
+
+      .label {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 10px;
+
+        .labelColor {
+          width: 14px;
+          height: 14px;
+          border-radius: 5px;
+        }
+        .title {
+          color: #99b2c6;
+          font-weight: 500;
+          font-size: 16px;
+        }
+      }
+
+      .statistic {
+        display: flex;
+        justify-content: space-between;
+
+        .total {
+          font-weight: 900;
+          font-size: 34px;
+          color: #99b2c6;
+        }
+        .status {
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          .statArrow {
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+          }
+
+          .statText {
+            font-size: 14px;
+          }
+        }
+      }
+      &.sales {
+        .label {
+          .labelColor {
+            background-color: #1ad598;
+          }
+        }
+        .statArrow {
+          background-color: rgba(26, 213, 152, 0.2);
+          svg {
+            color: #1ad598;
+          }
+        }
+        .statText {
+          color: #1ad598;
+        }
+      }
+
+      &.purchases {
+        .label {
+          .labelColor {
+            background-color: #ff6a17;
+          }
+        }
+        .statArrow {
+          background-color: rgba(255, 106, 23, 0.2);
+          svg {
+            color: #ff6a17;
+          }
+        }
+        .statText {
+          color: #ff6a17;
+        }
+      }
+
+      &.num {
+        .label {
+          .labelColor {
+            background-color: #4895ef;
+          }
+        }
+        .statArrow {
+          background-color: rgba(72, 149, 239, 0.2);
+          svg {
+            color: #4895ef;
+          }
+        }
+        .statText {
+          color: #4895ef;
+        }
+      }
+    }
+  }
+  .ChartStatistics {
+    background-color: #fcfcfc;
+    border-radius: 15px;
+    padding: 26px 30px;
+    margin-bottom: 28px;
+
+    .head {
+      h2 {
+        color: #5f5f5f;
+        font-weight: 500;
+        font-size: 16px;
+      }
+    }
+  }
+  .sectionS3 {
+    margin-bottom: 25px;
+  }
+
+  @media (max-width: 860px) {
+    .StatisticsCards_section {
+      .card {
+        .statistic {
+          flex-direction: column;
+          .total {
+            margin-bottom: 10px;
+          }
+        }
+      }
+    }
+  }
+}

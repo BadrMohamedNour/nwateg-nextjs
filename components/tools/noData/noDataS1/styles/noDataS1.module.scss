@@ -1,0 +1,20 @@
+@import 'variables';
+.noDataS1 :global {
+
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    background: #fafafa;
+    margin-top: 10px;
+    border-radius: 4px;
+
+    .icon {
+        font-size: 30px;
+        color: #b88390;
+    }
+    .title{
+        color: $c-f-s;
+    }
+}

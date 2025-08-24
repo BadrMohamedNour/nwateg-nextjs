@@ -1,0 +1,51 @@
+@import "_variables";
+
+.CreateNewOrderComponentPage :global {
+  padding-bottom: 85px;
+
+  .OrderTotal_form {
+    border-top: 1px solid #f1f1f1;
+    padding: 25px 42px 0px;
+
+    .summary {
+      display: flex;
+      gap: 60px;
+
+      .title,
+      .num {
+        font-size: 16px;
+        color: #919396;
+      }
+
+      .title {
+        margin-bottom: 25px;
+      }
+
+      .num {
+        font-weight: 700;
+      }
+    }
+
+    .total {
+      margin-bottom: 40px;
+
+      .text {
+        font-size: 20px;
+        color: $c-p;
+        font-weight: 100;
+        text-align: end;
+        margin-bottom: 16px;
+      }
+      .num {
+        font-weight: 700;
+        font-size: 24px;
+        text-align: end;
+        color: $c-p;
+      }
+    }
+    .btns {
+      gap: 28px;
+      padding-bottom: 85px;
+    }
+  }
+}

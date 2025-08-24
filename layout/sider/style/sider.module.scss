@@ -1,0 +1,415 @@
+@import "_variables";
+
+.antLayoutSiderPage :global {
+  .ant-layout-sider {
+    flex: 0 0 250px !important;
+    max-width: 276px !important;
+    min-width: 276px !important;
+    width: 276px !important;
+    transition: all 0s !important;
+  }
+
+  .ant-layout-sider-children {
+    position: fixed;
+    background: #fff;
+    width: inherit;
+    overflow: hidden;
+  }
+
+  .ant-menu:first-child {
+    padding: 0px 20px;
+    height: 100%;
+    overflow-x: scroll;
+    margin-top: 63px !important;
+  }
+
+  .antLayoutSider {
+    overflow: auto;
+    background: #fff;
+
+    .logo {
+      text-align: center;
+      margin-top: 42px;
+    }
+
+    .icons {
+      background-color: $c-f-s;
+      mask-size: 100% 100%;
+      mask-repeat: no-repeat;
+    }
+
+    .ant-menu-submenu-open {
+      .ant-menu-submenu-title {
+        color: $c-p;
+
+        .icons {
+          background: $c-p;
+        }
+
+        .ant-menu-title-content,
+        .ant-menu-submenu-arrow {
+          color: $c-p;
+        }
+      }
+
+      .ant-menu-submenu-title {
+        font-weight: bold;
+        font-size: 16px;
+      }
+    }
+
+    .ant-menu-item {
+      height: 48px;
+      color: $c-f-s;
+      padding: 12px 20px;
+    }
+
+    .MenuHomeIcon {
+      width: 24px;
+      height: 24px;
+      mask-image: url(/icons/sider/menuOverview.svg);
+      opacity: 0.2;
+    }
+
+    .MenuBranches {
+      width: 24px;
+      height: 24px;
+      mask-image: url(/icons/sider/menuBranches.svg);
+    }
+
+    .menuManagement {
+      width: 24px;
+      height: 24px;
+      mask-image: url(/icons/sider/menuManagement.svg);
+    }
+
+    .menuPointOfSales {
+      width: 24px;
+      height: 24px;
+      mask-image: url(/icons/sider/menuPointOfSales.svg);
+    }
+
+    .menuCostCenters {
+      width: 24px;
+      height: 24px;
+      mask-image: url(/icons/sider/menuCostCenters.svg);
+    }
+
+    .menuReports {
+      width: 24px;
+      height: 24px;
+      mask-image: url(/icons/sider/menuReports.svg);
+    }
+
+    .menuStatistics {
+      width: 24px;
+      height: 24px;
+      mask-image: url(/icons/sider/menuStatistics.svg);
+    }
+
+    .menuTechnicalSupport {
+      width: 24px;
+      height: 24px;
+      mask-image: url(/icons/sider/menuTechnicalSupport.svg);
+    }
+
+    .menuSetting {
+      width: 24px;
+      height: 24px;
+      mask-image: url(/icons/sider/menuSetting.svg);
+    }
+
+    .ant-menu-item.ant-menu-item-selected {
+      .icons {
+        background-color: #008d36;
+      }
+      .MenuHomeIcon {
+        mask-image: url(/icons/sider/menuOverviewAct.svg);
+        opacity: 1;
+      }
+      .MenuBranches {
+        mask-image: url(/icons/sider/menuBranchesAct.svg);
+      }
+      .menuManagement {
+        mask-image: url(/icons/sider/menuManagementAct.svg);
+      }
+      .menuPointOfSales {
+        mask-image: url(/icons/sider/menuPointOfSalesAct.svg);
+      }
+      .menuCostCenters {
+        mask-image: url(/icons/sider/menuCostCentersAct.svg);
+      }
+      .menuReports {
+        mask-image: url(/icons/sider/menuReportsAct.svg);
+      }
+      .menuStatistics {
+        mask-image: url(/icons/sider/menuStatisticsAct.svg);
+      }
+    }
+
+    .ant-menu-root {
+      padding-bottom: 40px;
+      margin-top: 50px;
+      overflow-y: auto;
+      overflow-x: hidden;
+      height: calc(100vh - 85px);
+      border-right: none;
+
+      li {
+        margin: 16px 0px;
+      }
+
+      li:first-child {
+        margin-top: 0px;
+      }
+
+      .ant-menu-sub {
+        li {
+          padding-left: 10px !important;
+
+          &:lang(ar) {
+            padding-left: 10px !important;
+          }
+        }
+      }
+    }
+
+    .ant-menu-inline .ant-menu-selected::after,
+    .ant-menu-inline .ant-menu-item-selected::after {
+      opacity: 0;
+    }
+
+    .ant-menu-title-content {
+      color: $c-s;
+      opacity: 0.6;
+      font-weight: 500;
+      font-size: 18px;
+    }
+
+    .ant-menu:not(.ant-menu-horizontal) .ant-menu-item-selected {
+      background: rgba(0, 141, 54, 0.1);
+      color: #878787;
+      border-right: 6px solid $c-p;
+
+      .ant-menu-title-content {
+        color: $c-f-p;
+        font-weight: 700;
+        opacity: 1;
+      }
+    }
+
+    .ant-menu-submenu-title {
+      padding-right: 20px;
+      padding-left: 20px;
+      border-radius: 10px;
+    }
+
+    .ant-menu-item,
+    .ant-menu-submenu-title {
+      &:hover {
+        color: $c-p;
+
+        &::after,
+        &::before {
+          color: $c-p;
+        }
+      }
+    }
+
+    .ant-menu-submenu-selected {
+      &.ant-menu-submenu {
+        &:hover {
+          .ant-menu-item-icon {
+            background: #fff;
+          }
+
+          .ant-menu-title-content,
+          .ant-menu-submenu-arrow {
+            color: #444;
+          }
+
+          .ant-menu-submenu-title {
+            .ant-menu-title-content,
+            .ant-menu-submenu-arrow {
+              color: #fff !important;
+            }
+          }
+        }
+      }
+
+      .ant-menu-submenu-title {
+        color: #fff;
+        background: $c-p;
+
+        &:hover {
+          svg {
+            color: #fff;
+          }
+
+          .ant-menu-submenu-arrow {
+            color: #fff;
+          }
+        }
+
+        .icons {
+          background: #fff;
+        }
+
+        .ant-menu-title-content,
+        .ant-menu-submenu-arrow {
+          color: #fff;
+        }
+      }
+    }
+
+    .ant-menu-submenu {
+      &:hover {
+        .ant-menu-item-icon {
+          background: #444;
+        }
+
+        .ant-menu-title-content,
+        .ant-menu-submenu-arrow {
+          color: #444;
+        }
+      }
+
+      ul {
+        margin-top: 14px;
+      }
+
+      .ant-menu-item-only-child {
+        padding-right: 30px !important;
+      }
+
+      .ant-menu-sub {
+        background-color: #fff !important;
+      }
+
+      ul {
+        li {
+          margin-top: 0px;
+
+          .ant-menu-title-content {
+            color: $c-f-s;
+          }
+        }
+      }
+
+      .ant-menu-item-selected {
+        background: none !important;
+
+        .ant-menu-title-content {
+          color: $c-p !important;
+          font-size: 14px !important;
+        }
+      }
+    }
+  }
+
+  .ant-layout-sider-collapsed {
+    flex: 0 0 80px !important;
+    max-width: 80px !important;
+    min-width: 80px !important;
+    width: 80px !important;
+
+    .ant-menu {
+      padding: 0px 0px;
+    }
+
+    .ant-menu-item {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 0px;
+    }
+
+    .ant-menu-title-content {
+      display: none !important;
+    }
+
+    .logo {
+      img {
+        height: 35px;
+        margin-bottom: 23px;
+      }
+    }
+  }
+
+  .Hmenu {
+    left: 264px;
+    font-size: 24px;
+    color: #c2c1c1;
+    margin-top: 53px;
+    position: fixed;
+    cursor: pointer;
+    z-index: 11;
+    transition: all 0.2s;
+
+    &.close {
+      transition: all 1s;
+      left: 68px;
+      margin-top: 10px;
+    }
+  }
+
+  @media (max-width: 991px) {
+    .antLayoutSider {
+      .ant-menu-item {
+        border-radius: 2px;
+      }
+
+      .ant-menu-submenu-title {
+        border-radius: 2px;
+      }
+    }
+  }
+
+  @media (max-width: 800px) {
+    .Hmenu {
+      transition: all 0s !important;
+    }
+  }
+
+  @media (max-width: 767px) {
+    .antLayoutSider {
+      position: absolute;
+      z-index: 10;
+    }
+
+    .ant-layout-sider-collapsed {
+      display: none;
+    }
+
+    .Hmenu {
+      transition: all 0s;
+
+      &.close {
+        transition: all 0s;
+        left: 0;
+        background: $c-p;
+        color: #fff;
+        border: 1px solid #fff;
+        padding: 9px;
+        border-radius: 0px 10px 10px 0px;
+        font-size: 19px;
+        height: 37px;
+        display: flex;
+        align-items: center;
+      }
+
+      &.open {
+        left: 260px;
+        background: #fff;
+        color: $c-error;
+        border: 1px solid $c-error;
+        border-radius: 50%;
+        width: 35px;
+        height: 35px;
+        align-items: center;
+        justify-content: center;
+        display: flex;
+      }
+    }
+  }
+}

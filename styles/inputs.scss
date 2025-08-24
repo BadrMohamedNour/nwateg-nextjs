@@ -1,0 +1,41 @@
+@import "_variables";
+
+.inputS1 {
+  input,
+  textarea,
+  .ant-select-selector {
+    background-color: #f9f9f9 !important;
+    height: 40px !important;
+    border: 1px solid #ececec;
+    border-radius: 5px !important;
+  }
+
+  .ant-select-selector {
+    input {
+      background-color: #f9f9f9;
+      height: 100%;
+      display: flex;
+      align-items: center;
+    }
+
+    .ant-select-selection-placeholder,
+    .ant-select-selection-item {
+      display: flex;
+      align-items: center;
+    }
+  }
+
+  textarea {
+    height: 195px !important;
+    resize: none;
+
+    &.notes {
+      height: 120px !important;
+    }
+  }
+
+  .ant-input-number {
+    border: none;
+    width: 100%;
+  }
+}

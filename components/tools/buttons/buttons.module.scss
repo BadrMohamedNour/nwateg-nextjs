@@ -1,0 +1,61 @@
+@import "variables";
+
+.ButtonsS1 :global {
+  button {
+    background: $color-bg-primary;
+    border-radius: 20px;
+    padding: 6px 36px;
+    box-shadow: none;
+    border: 1px solid transparent;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    &:hover {
+      border: 1px solid $c-f-t;
+      color: $c-f-t;
+    }
+  }
+}
+
+.ButtonsS2 :global {
+  height: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  button {
+    color: $c-f-t;
+    box-shadow: none;
+    border: none;
+    background-color: transparent;
+    position: relative;
+    &:hover {
+      color: $c-p;
+    }
+
+    &:after {
+      content: "";
+      width: 54%;
+      height: 1px;
+      position: absolute;
+      background-color: $color-bg-primary;
+      bottom: 5px;
+      left: 15px;
+    }
+  }
+}
+
+.ButtonsSearch :global {
+  button {
+    background-color: $color-bg-primary;
+    border: none;
+    box-shadow: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    padding: 7px 12px;
+    margin-top: 5px;
+  }
+}
